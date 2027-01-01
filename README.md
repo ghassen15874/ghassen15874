@@ -1,79 +1,64 @@
 <p align="center">
-  <img src="assets/hero.svg" alt="GHASSEN — Now Streaming" width="100%" />
+  <picture>
+    <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg">
+    <img src="assets/hero.svg" width="100%" alt="Ghassen, Now Streaming. AI Engineer and Software Developer building custom AI engines, developer tools and intelligent software.">
+  </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/ghassen15874"><img src="https://img.shields.io/badge/▶_GitHub-View_Profile-f1a34a?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://www.linkedin.com/in/ghassenhaouache/"><img src="https://img.shields.io/badge/LinkedIn-More_Info-24201d?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/ghassen15874?tab=repositories"><img src="assets/btn-view.svg" height="44" alt="View projects"></a>&nbsp;
+  <a href="https://www.linkedin.com/in/ghassenhaouache/"><img src="assets/btn-info.svg" height="44" alt="LinkedIn"></a>
 </p>
 
-## Continue building <sub><sup>most recently updated</sup></sub>
+## 🔥 Top picks
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://github.com/ghassen15874/Pyshare"><img src="assets/card-pyshare.svg" width="100%" alt="PyShare" /></a></td>
-    <td width="50%"><a href="https://github.com/ghassen15874"><img src="assets/card-anime.svg" width="100%" alt="Anime Cinematic" /></a></td>
-  </tr>
-  <tr>
-    <td width="50%"><a href="https://github.com/ghassen15874/PolyVox"><img src="assets/card-polyvox.svg" width="100%" alt="PolyVox" /></a></td>
-    <td width="50%"><a href="https://github.com/ghassen15874"><img src="assets/card-wagi.svg" width="100%" alt="WAGI" /></a></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ghassen15874/PolyVox"><img src="assets/poster-polyvox.svg" width="24%" alt="Polyvox"></a>
+  <a href="https://github.com/ghassen15874/Pyshare"><img src="assets/poster-pyshare.svg" width="24%" alt="Pyshare"></a>
+  <a href="https://github.com/ghassen15874?tab=repositories&amp;q=wagi"><img src="assets/poster-wagi.svg" width="24%" alt="Wagi"></a>
+  <a href="https://github.com/ghassen15874?tab=repositories&amp;q=videoagent"><img src="assets/poster-videoagent.svg" width="24%" alt="Video Agent"></a>
+</p>
 
-## Top on GitHub <sub><sup>selected projects</sup></sub>
+## 🍿 More to watch
 
-<table>
-  <tr>
-    <td align="center" width="25%"><a href="https://github.com/ghassen15874/PolyVox"><img src="assets/card-polyvox.svg" width="100%" alt="PolyVox" /></a><br/><b>01 · POLYVOX</b><br/><sub>Speech technology</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/ghassen15874/Pyshare"><img src="assets/card-pyshare.svg" width="100%" alt="PyShare" /></a><br/><b>02 · PYSHARE</b><br/><sub>Python tooling</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/ghassen15874"><img src="assets/card-wagi.svg" width="100%" alt="WAGI" /></a><br/><b>03 · WAGI</b><br/><sub>AI full-stack</sub></td>
-    <td align="center" width="25%"><a href="https://github.com/ghassen15874"><img src="assets/card-anime.svg" width="100%" alt="Anime Cinematic" /></a><br/><b>04 · ANIMATION</b><br/><sub>Visual engineering</sub></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/ghassen15874?tab=repositories&amp;q=anime"><img src="assets/card-anime.svg" width="49%" alt="Anime Cinematic"></a>
+  <a href="https://github.com/ghassen15874?tab=repositories&amp;q=airllm"><img src="assets/card-airllm.svg" width="49%" alt="Drama3 Airllm"></a>
+  <a href="https://github.com/ghassen15874?tab=repositories&amp;q=sdxl"><img src="assets/card-sdxl.svg" width="49%" alt="Sdxl Engine"></a>
+  <a href="https://github.com/ghassen15874?tab=repositories&amp;q=ragnarock"><img src="assets/card-ragnarock.svg" width="49%" alt="Ragnarock"></a>
+</p>
 
-## Episodes
+## 📺 Episodes
 
 | Episode | Title | Logline | Stars |
 |:--|:--|:--|--:|
-| S1:E1 | [PyShare](https://github.com/ghassen15874/Pyshare) | Python environment & package storage | — |
-| S1:E2 | [VideoAgent](https://github.com/ghassen15874) | AI video workflows | — |
-| S1:E3 | [RagnaRock](https://github.com/ghassen15874) | AI / software project | — |
-| S1:E4 | [tuxcut-Remake](https://github.com/ghassen15874) | Desktop application | — |
-| S1:E5 | [PolyVox](https://github.com/ghassen15874/PolyVox) | Text-to-speech technology | — |
-| S1:E6 | [DRAMA3 AirLLM](https://github.com/ghassen15874) | Large-model inference & GPU optimization | — |
-| S1:E7 | [SDXL Custom Engine](https://github.com/ghassen15874) | Custom image generation engine | — |
-| S1:E8 | [WAGI](https://github.com/ghassen15874) | AI-powered full-stack application | — |
+| S1:E1 | **<a href="https://github.com/ghassen15874/Pyshare">PyShare</a>** | Python environment &amp; package storage | ![stars](https://img.shields.io/github/stars/ghassen15874/Pyshare?style=flat&label=%E2%98%85&color=f1a34a) |
+| S1:E2 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=videoagent">VideoAgent</a>** | AI video workflows |  |
+| S1:E3 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=ragnarock">RagnaRock</a>** | AI / software project |  |
+| S1:E4 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=tuxcut">tuxcut-Remake</a>** | Desktop application |  |
+| S1:E5 | **<a href="https://github.com/ghassen15874/PolyVox">PolyVox</a>** | Text-to-speech technology | ![stars](https://img.shields.io/github/stars/ghassen15874/PolyVox?style=flat&label=%E2%98%85&color=f1a34a) |
+| S1:E6 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=airllm">DRAMA3 AirLLM</a>** | Large-model inference &amp; GPU optimization |  |
+| S1:E7 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=sdxl">SDXL Custom Engine</a>** | Custom image generation engine |  |
+| S1:E8 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=wagi">WAGI</a>** | AI-powered full-stack application |  |
+| S1:E9 | **<a href="https://github.com/ghassen15874?tab=repositories&amp;q=anime">Anime Cinematic</a>** | Character animation &amp; visual storytelling |  |
 
-## Cast
-
-<p>
-  <img src="https://skillicons.dev/icons?i=python,js,ts,java,rust,html,css,react,svelte,fastapi,docker,postgres,sqlite,linux,git,pytorch" alt="Technology stack" />
-</p>
-
-## Ratings
-
-<table>
-  <tr>
-    <th>Contributions</th>
-    <th>Current streak</th>
-    <th>Longest streak</th>
-    <th>Stars</th>
-    <th>Repositories</th>
-  </tr>
-  <tr>
-    <td align="center"><img src="https://github-readme-stats.vercel.app/api?username=ghassen15874&show=contributions&hide_title=true&hide_rank=true&hide=stars,commits,prs,issues&theme=transparent&hide_border=true" height="24" /></td>
-    <td align="center"><img src="https://github-readme-streak-stats.herokuapp.com?user=ghassen15874&theme=dark&hide_border=true&background=00000000&ring=F1A34A&fire=E65C32&currStreakLabel=F1A34A" height="24" /></td>
-    <td align="center">GitHub streak stats</td>
-    <td align="center"><img src="https://img.shields.io/github/stars/ghassen15874?affiliations=OWNER&style=flat&label=%E2%98%85&color=f1a34a" /></td>
-    <td align="center"><img src="https://img.shields.io/badge/Public_repositories-live-f1a34a?style=flat" /></td>
-  </tr>
-</table>
+## 🎭 Cast
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ghassen15874&layout=compact&theme=transparent&hide_border=true&title_color=f1a34a&text_color=e8dfd8" alt="Top languages" />
+  <img src="https://skillicons.dev/icons?i=python,js,ts,java,rust,html,css,react,svelte,fastapi,docker,postgres,sqlite,linux,git,pytorch&amp;perline=8" alt="Python, JavaScript, TypeScript, Java, Rust, HTML, CSS, React, Svelte, FastAPI, Docker, PostgreSQL, SQLite, Linux, Git, PyTorch">
+</p>
+
+## ⭐ Ratings
+
+<p align="center">
+  <img src="https://img.shields.io/github/stars/ghassen15874?affiliations=OWNER&amp;style=for-the-badge&amp;label=Total%20stars&amp;color=f1a34a&amp;labelColor=24201d" alt="Total stars">
+  <img src="https://img.shields.io/github/followers/ghassen15874?style=for-the-badge&amp;label=Followers&amp;color=f1a34a&amp;labelColor=24201d" alt="Followers">
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=ghassen15874&amp;hide_border=true&amp;background=15110F&amp;ring=F1A34A&amp;fire=E65C32&amp;currStreakNum=FFF8F0&amp;sideNums=FFF8F0&amp;currStreakLabel=F1A34A&amp;sideLabels=E8DFD8&amp;dates=8D7B70" width="80%" alt="Contributions and streaks">
 </p>
 
 ---
 
-<p align="center"><sub>Python · JavaScript · SQL · HTML · TypeScript · Rust</sub></p>
 <p align="center"><i>Now streaming: ideas turned into systems.</i></p>
